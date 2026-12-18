@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — ANTIROUBO PRO</title>
+<meta name="claude:search" content="Política de Privacidade da aplicação Android antirroubo ANTIROUBO PRO: que dados existem, onde ficam, quem os recebe, segurança e direitos do titular. Página de texto com uma tabela de dados.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="top"><div class="wrap"><a class="logo" href="index.html">ANTIROUBO PRO</a><div class="links"><a href="index.html">Início</a><a href="termos.html">Termos</a></div></div></nav>
+<main class="doc">
+<h1>Política de Privacidade</h1>
+<p class="muted">Versão 1.1 · em vigor a partir de 18 de Dezembro de 2026</p>
+<p>O ANTIROUBO PRO guarda os dados de protecção no próprio telemóvel e na conta Google do utilizador. Nós não recebemos as fotografias, as localizações nem o histórico de ocorrências.</p>
+
+<h2>1. Responsável</h2>
+<p>Fábio Cambambe, criador do ANTIROUBO PRO, Luanda, Angola. Contacto para privacidade: fabiocambambe@gmail.com · WhatsApp +244 926 890 906. Aplica-se a Lei n.º 22/11, de 17 de Junho (Lei da Protecção de Dados Pessoais).</p>
+
+<h2>2. Que dados existem e onde ficam</h2>
+<table class="stack">
+<thead><tr><th>Dado</th><th>Para quê</th><th>Onde fica</th><th>Quem recebe</th></tr></thead>
+<tbody>
+<tr><td>Nome do proprietário e números de emergência</td><td>Identificar o dono e enviar alertas</td><td>Telemóvel, cifrado</td><td>Ninguém</td></tr>
+<tr><td>Fotografia de quem tenta usar o telemóvel</td><td>Identificar o possível intruso</td><td>Telemóvel, cifrada</td><td>Os números de emergência (só o aviso por SMS) e a conta Google do utilizador, se activada</td></tr>
+<tr><td>Localização GPS</td><td>Mostrar onde está o telemóvel</td><td>Telemóvel, cifrada</td><td>Números de emergência por SMS e conta Google do utilizador, se activada</td></tr>
+<tr><td>Dados do cartão SIM (operadora, número, identificador)</td><td>Detectar troca de SIM</td><td>Telemóvel, cifrados</td><td>Números de emergência por SMS</td></tr>
+<tr><td>Histórico de ocorrências</td><td>Consultar o que aconteceu</td><td>Telemóvel, base de dados cifrada</td><td>Conta Google do utilizador, se activada</td></tr>
+<tr><td>Código do telemóvel</td><td>Activar a licença</td><td>Telemóvel</td><td>Nós, só quando o utilizador pede a licença</td></tr>
+<tr><td>Nome, contacto e pagamento do comprador</td><td>Vender, facturar e dar suporte</td><td>Os nossos registos de vendas</td><td>Nós</td></tr>
+<tr><td>Comandos remotos por SMS e código remoto</td><td>Localizar, tocar o alarme, bloquear ou fotografar à distância</td><td>Telemóvel: código guardado de forma irreversível; o SMS do comando fica na caixa de mensagens</td><td>O número que enviou o comando recebe a resposta (localização, bateria, estado)</td></tr>
+</tbody>
+</table>
+<p>A verificação da licença é feita no telemóvel, sem enviar dados para nós.</p>
+
+<h2>3. Serviços de terceiros</h2>
+<ul>
+<li><b>Operadora móvel:</b> transporta os SMS de alerta.</li>
+<li><b>Google (Gmail, Drive, Sheets, Apps Script):</b> só se o utilizador configurar os alertas por email. O script corre na conta Google do próprio utilizador, que controla esses dados.</li>
+<li><b>Localização:</b> calculada no telemóvel pelos serviços de localização do Google Play ou, nos telemóveis sem esses serviços, pelo GPS do próprio Android.</li>
+</ul>
+<p>Não vendemos dados, não mostramos publicidade e não partilhamos informação com terceiros para fins comerciais.</p>
+
+<h2>4. Fotografias de terceiros</h2>
+<p>A app fotografa quem tenta usar o telemóvel protegido, sempre com um ecrã de aviso visível. O utilizador é responsável por usar essas imagens apenas para proteger o seu telemóvel e para as entregar às autoridades, se necessário.</p>
+
+<h2>5. Segurança</h2>
+<ul>
+<li>PIN guardado só de forma irreversível (PBKDF2).</li>
+<li>Fotografias e definições cifradas com AES-256, com a chave no cofre do telemóvel (Android Keystore).</li>
+<li>Histórico numa base de dados cifrada (SQLCipher).</li>
+<li>Envio para o Google por ligação cifrada (HTTPS), protegido por uma chave secreta.</li>
+<li>Comandos remotos por SMS só com o código remoto. Três códigos errados bloqueiam os comandos durante 1 hora e ficam no histórico.</li>
+</ul>
+
+<h2>6. Conservação e eliminação</h2>
+<ul>
+<li>Os dados no telemóvel ficam até o utilizador apagar o histórico ou desinstalar a app.</li>
+<li>Os dados na conta Google do utilizador ficam até ele os apagar no Drive, no Sheets ou no Gmail.</li>
+<li>Os registos de vendas ficam guardados durante o prazo legal exigido para efeitos fiscais.</li>
+</ul>
+
+<h2>7. Direitos do titular</h2>
+<p>O utilizador pode pedir acesso, rectificação ou eliminação dos dados que temos sobre ele (registos de vendas e suporte) através dos contactos do ponto 1. Também pode apresentar reclamação à Agência de Protecção de Dados (APD).</p>
+
+<h2>8. Menores</h2>
+<p>A licença é vendida a maiores de 18 anos. Um telemóvel usado por um menor pode ser protegido pelos pais ou tutores, com conhecimento do menor.</p>
+
+<h2>9. Alterações</h2>
+<p>As alterações a esta Política são publicadas nesta página, com a data da nova versão.</p>
+</main>
+<footer><div class="wrap"><span>© 2026 ANTIROUBO PRO · Fábio Cambambe, Luanda</span><span><a href="index.html">Início</a> · <a href="termos.html">Termos de Uso</a></span></div></footer>
+</body>
+</html>
